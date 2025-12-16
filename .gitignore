@@ -1,0 +1,86 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Model weights (too large for GitHub)
+*.pth
+*.pt
+*.h5
+*.pkl
+
+# Data files (don't upload datasets)
+*.parquet
+*.csv
+data/
+datasets/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Virtual environment
+venv/
+env/
+ENV/
+```
+
+**Save this as `.gitignore` in your main folder**
+
+---
+
+## **🎯 FINAL STRUCTURE - COPY THIS:**
+```
+alzheimer-detection-hack4health/
+│
+├── README.md
+├── requirements.txt
+├── .gitignore (optional)
+│
+├── notebooks/
+│   ├── competition_model.ipynb
+│   └── oasis_multimodal.ipynb
+│
+├── results/
+│   ├── competition/
+│   │   ├── confusion_matrix.png
+│   │   └── training_curves.png
+│   └── oasis/
+│       ├── confusion_matrix_patient.png
+│       └── training_history.png
+│
+└── docs/
+    └── PROJECT_SUMMARY.pdf
+```
+
+**Total files: ~10-12**
+
+**Total size: ~5-10 MB (without model weights)**
+
+**Upload time: 2-3 minutes**
+
+---
+
+## **✅ CHECKLIST - ORGANIZE YOUR FILES:**
+```
+☐ Create main folder: alzheimer-detection-hack4health/
+☐ Create subfolders: notebooks/, results/, docs/
+☐ Copy competition notebook → notebooks/
+☐ Copy OASIS notebook → notebooks/
+☐ Copy competition images → results/competition/
+☐ Copy OASIS images → results/oasis/
+☐ Create requirements.txt (copy from above)
+☐ Create .gitignore (optional, copy from above)
+☐ Later: Add README.md (you'll write)
+☐ Later: Add PROJECT_SUMMARY.pdf (you'll write)
